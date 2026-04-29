@@ -37,7 +37,6 @@ enum Kaboom {
 	Bobo(#[from] Bobo),
 }
 
-
 fn iffy() -> Result<(), Kaboom> {
 	Err(Fatal)?
 }
